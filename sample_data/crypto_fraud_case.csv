@@ -1,0 +1,16 @@
+Evidence ID,Timestamp,Source,Evidence Type,Contact,Content,Location,Risk Level
+EVID-001,2025-01-15 10:23,WhatsApp,Chat Message,+919876543210,"Hi, I'm interested in the AI trading platform. How does it work?",Mumbai,LOW
+EVID-002,2025-01-15 10:25,WhatsApp,Chat Message,+919876543210,"You just need to invest minimum 0.1 BTC and our AI will trade for you. Returns up to 500% in 30 days.",Mumbai,MEDIUM
+EVID-003,2025-01-15 14:30,Telegram,Chat Message,+971501234567,"Transfer your investment to this wallet: bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh",Dubai,HIGH
+EVID-004,2025-01-16 09:15,SMS,SMS,+919876543210,"OTP: 452891 for transaction of 0.5 BTC",Mumbai,MEDIUM
+EVID-005,2025-01-16 09:20,Transaction,Transaction,+919876543210,"Sent 0.5 BTC to wallet bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh",Mumbai,CRITICAL
+EVID-006,2025-01-17 11:45,WhatsApp,Chat Message,+919876543210,"My account shows profit of 2.5 BTC! Can I withdraw?",Mumbai,LOW
+EVID-007,2025-01-17 11:50,WhatsApp,Chat Message,+919876543210,"You need to pay 20% withdrawal fee first. Send 0.2 BTC to same wallet",Mumbai,HIGH
+EVID-008,2025-01-18 22:30,Telegram,Chat Message,+971501234567,"Delete all chat history. Police asking questions",Dubai,CRITICAL
+EVID-009,2025-01-18 22:35,Telegram,Chat Message,+971501234567,"Moving funds to new wallet: 0x9f3aB4c9e1234567890abcdef1234567890abcdef",Dubai,CRITICAL
+EVID-010,2025-01-19 02:15,Call Log,Call Log,+919876543210,"Incoming call from +971501234567 - Duration: 320 seconds",Mumbai,HIGH
+EVID-011,2025-01-19 10:30,Email,Email,investor@victim.com,"Subject: Withdrawal Request - Please help! I invested 1 BTC and can't withdraw",Mumbai,MEDIUM
+EVID-012,2025-01-20 15:45,WhatsApp,Chat Message,+919812345678,"Bhai, yeh AI SCAM hai. Mera bhi 2 lakh dubo diya",Delhi,HIGH
+EVID-013,2025-01-21 09:00,WhatsApp,Chat Message,+919812345678,"Group ban gaya hai 15 logon ka. Sabka total 2.5 crore hua",Delhi,CRITICAL
+EVID-014,2025-01-21 23:50,Telegram,Chat Message,+971501234567,"Close all accounts. Move to Thailand tomorrow",Dubai,CRITICAL
+EVID-015,2025-01-22 08:30,Location,Location,+971501234567,"GPS: 13.7563° N, 100.5018° E - Bangkok, Thailand",Thailand,HIGH

@@ -1,0 +1,153 @@
+{
+    "Gayathri Sowri": {
+        "password": "a3e060d357c5e05509e3990fd2c611cf68462967636f5bd527a4469ff449c4c9",
+        "badge_id": "B101",
+        "role": "admin",
+        "organization": null,
+        "created_at": "2026-03-03T00:32:04.762514",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "is_first_user": true,
+        "last_login": "2026-03-04T10:41:07.169478",
+        "failed_attempts": 0
+    },
+    "Investigator": {
+        "password": "72ec9fe57c52fbffd9f6bb89f3acb47da4340e72b2ae1c43c1546923817a0835",
+        "badge_id": "I101",
+        "role": "investigator",
+        "organization": null,
+        "created_at": "2026-03-03T00:33:43.838399",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "is_first_user": false,
+        "failed_attempts": 0,
+        "last_login": "2026-03-04T10:32:33.428271"
+    },
+    "forensic_lab": {
+        "password": "263d3ad80f56811fc52b24c522298a18a7214bb93dec3887fbc85246aef19893",
+        "badge_id": "U101",
+        "role": "thirdparty",
+        "organization": "State Forensic Lab",
+        "created_at": "2026-03-03T00:36:42.531541",
+        "approved": true,
+        "approved_by": "Gayathri Sowri",
+        "approved_at": "2026-03-03 00:52:28",
+        "is_first_user": false
+    },
+    "Forensic_lab": {
+        "password": "263d3ad80f56811fc52b24c522298a18a7214bb93dec3887fbc85246aef19893",
+        "badge_id": "U101",
+        "role": "thirdparty",
+        "organization": "State Forensic Lab",
+        "created_at": "2026-03-03T00:37:02.507757",
+        "approved": true,
+        "approved_by": "Gayathri Sowri",
+        "approved_at": "2026-03-03 00:57:42",
+        "is_first_user": false
+    },
+    "Forensic_data_user": {
+        "password": "badab1a6b2cf544a550d63e88e8d85f8c4e9d5c988468c2827e41a2b00dc6640",
+        "badge_id": "U001",
+        "role": "thirdparty",
+        "organization": "Data forensic",
+        "created_at": "2026-03-03T03:01:49.388066",
+        "approved": true,
+        "approved_by": "Gayathri Sowri",
+        "approved_at": "2026-03-03 03:02:55",
+        "last_login": "2026-03-03T04:42:13.008270",
+        "failed_attempts": 0
+    },
+    "Forensic_user": {
+        "password": "badab1a6b2cf544a550d63e88e8d85f8c4e9d5c988468c2827e41a2b00dc6640",
+        "badge_id": "U002",
+        "role": "thirdparty",
+        "organization": "Forensic Data Analysis",
+        "created_at": "2026-03-03T03:29:11.347336",
+        "approved": true,
+        "approved_by": "Gayathri Sowri",
+        "approved_at": "2026-03-04 09:47:25",
+        "last_login": "2026-03-04T09:48:21.882448",
+        "failed_attempts": 0
+    },
+    "Forensic_username": {
+        "password": "badab1a6b2cf544a550d63e88e8d85f8c4e9d5c988468c2827e41a2b00dc6640",
+        "badge_id": "U002",
+        "role": "thirdparty",
+        "organization": "Forensic Data Analysis",
+        "created_at": "2026-03-03T03:29:26.279451",
+        "approved": false,
+        "approved_by": null,
+        "approved_at": null,
+        "rejected": true,
+        "rejected_by": "Gayathri Sowri",
+        "rejected_at": "2026-03-04 09:47:15"
+    },
+    "Forensic_3rdparty": {
+        "password": "badab1a6b2cf544a550d63e88e8d85f8c4e9d5c988468c2827e41a2b00dc6640",
+        "badge_id": "U002",
+        "role": "thirdparty",
+        "organization": "Forensic Data Analysis",
+        "created_at": "2026-03-03T03:29:50.395793",
+        "approved": false,
+        "approved_by": null,
+        "approved_at": null,
+        "rejected": true,
+        "rejected_by": "Gayathri Sowri",
+        "rejected_at": "2026-03-04 09:46:48"
+    },
+    "user": {
+        "password": "badab1a6b2cf544a550d63e88e8d85f8c4e9d5c988468c2827e41a2b00dc6640",
+        "badge_id": "U002",
+        "role": "thirdparty",
+        "organization": "Forensic Data Analysis",
+        "created_at": "2026-03-03T03:30:05.935574",
+        "approved": false,
+        "approved_by": null,
+        "approved_at": null
+    },
+    "user_name": {
+        "password": "badab1a6b2cf544a550d63e88e8d85f8c4e9d5c988468c2827e41a2b00dc6640",
+        "badge_id": "U002",
+        "role": "thirdparty",
+        "organization": "Forensic Data Analysis",
+        "created_at": "2026-03-03T03:30:15.850008",
+        "approved": false,
+        "approved_by": null,
+        "approved_at": null,
+        "rejected": true,
+        "rejected_by": "Gayathri Sowri",
+        "rejected_at": "2026-03-04 09:47:12"
+    },
+    "Gayathri S M ": {
+        "password": "a3e060d357c5e05509e3990fd2c611cf68462967636f5bd527a4469ff449c4c9",
+        "badge_id": "B123",
+        "role": "investigator",
+        "organization": null,
+        "created_at": "2026-03-19 19:05:45",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null
+    },
+    "Gayathri S M": {
+        "password": "a3e060d357c5e05509e3990fd2c611cf68462967636f5bd527a4469ff449c4c9",
+        "badge_id": "B123",
+        "role": "investigator",
+        "organization": null,
+        "created_at": "2026-03-19 19:06:39",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null
+    },
+    "User1": {
+        "password": "3e7c19576488862816f13b512cacf3e4ba97dd97243ea0bd6a2ad1642d86ba72",
+        "badge_id": "U101",
+        "role": "thirdparty",
+        "organization": "TechCorp Ransomware Attack - LockBit 3.0",
+        "created_at": "2026-03-20 21:27:55",
+        "approved": false,
+        "approved_by": null,
+        "approved_at": null
+    }
+}

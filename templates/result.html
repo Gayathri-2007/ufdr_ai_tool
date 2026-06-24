@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analysis Result</title>
+</head>
+<body>
+    <h2>Investigation Highlights</h2>
+    <ul>
+        {% for item in highlights %}
+        <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Top Risk Records</h2>
+    {{ tables | safe }}
+
+    <br><br>
+    <a href="/">Upload Another File</a>
+</body>
+</html>
